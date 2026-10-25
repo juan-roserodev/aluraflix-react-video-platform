@@ -76,15 +76,17 @@ npm start              # Inicia JSON Server (puerto 3001) y la app de React (pue
 - **Componentes reutilizables** y estilos encapsulados con styled-components.
 - **Validación de formularios** antes de enviar datos a la API.
 
-## 🌱 Próximos pasos
+## 🔍 Mejoras identificadas
 
-- Publicar una demo en línea con la API desplegada.
-- Migrar de Create React App a Vite.
+Lo que cambiaría hoy con lo que sé:
+
+- Migrar de Create React App, que ya está en desuso, a Vite.
 - Agregar pruebas con React Testing Library.
+- Publicar una demo en línea con la API desplegada.
 
 ## 👤 Autor
 
-**Juan David Rosero Reyes** · Desarrollador web junior
+**Juan David Rosero Reyes** · Desarrollador web full stack
 
 [![Portafolio](https://img.shields.io/badge/Portafolio-juan--roserodev.github.io-0A66C2?style=flat&logo=githubpages&logoColor=white)](https://juan-roserodev.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-david--reyes--dev-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/david-reyes-dev)
